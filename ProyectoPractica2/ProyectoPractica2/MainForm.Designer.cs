@@ -1,14 +1,14 @@
 ﻿/*
- * Created by SharpDevelop.
- * User: CC2_PC20
- * Date: 01/12/2026
- * Time: 02:04 p. m.
+ * Creado por SharpDevelop.
+ * Usuario: CC2_PC17
+ * Fecha: 02/12/2026
+ * Hora: 07:17 a. m.
  * 
- * To change this template use Tools | Options | Coding | Edit Standard Headers.
+ * Para cambiar esta plantilla use Herramientas | Opciones | Codificación | Editar Encabezados Estándar
  */
-namespace ProyectoPractica2
+namespace Producto
 {
-	partial class FrmLogin
+	partial class FrmProducto
 	{
 		/// <summary>
 		/// Designer variable used to keep track of non-visual components.
@@ -37,71 +37,114 @@ namespace ProyectoPractica2
 		private void InitializeComponent()
 		{
 			this.label1 = new System.Windows.Forms.Label();
-			this.label2 = new System.Windows.Forms.Label();
-			this.txtUsuario = new System.Windows.Forms.TextBox();
-			this.txtContraseña = new System.Windows.Forms.TextBox();
-			this.btnEntar = new System.Windows.Forms.Button();
+			this.lblClave = new System.Windows.Forms.Label();
+			this.lblNombre = new System.Windows.Forms.Label();
+			this.lblPrecio = new System.Windows.Forms.Label();
+			this.txtClave = new System.Windows.Forms.TextBox();
+			this.txtNombre = new System.Windows.Forms.TextBox();
+			this.txtPrecio = new System.Windows.Forms.TextBox();
+			this.btnGuardar = new System.Windows.Forms.Button();
+			this.btnCancelar = new System.Windows.Forms.Button();
 			this.SuspendLayout();
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(12, 18);
+			this.label1.Location = new System.Drawing.Point(24, 13);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(100, 23);
+			this.label1.Size = new System.Drawing.Size(151, 23);
 			this.label1.TabIndex = 0;
-			this.label1.Text = "User";
+			this.label1.Text = "DATOS DE EL PRODUCTO";
 			// 
-			// label2
+			// lblClave
 			// 
-			this.label2.Location = new System.Drawing.Point(12, 53);
-			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(100, 23);
-			this.label2.TabIndex = 1;
-			this.label2.Text = "Password";
+			this.lblClave.Location = new System.Drawing.Point(13, 60);
+			this.lblClave.Name = "lblClave";
+			this.lblClave.Size = new System.Drawing.Size(38, 23);
+			this.lblClave.TabIndex = 1;
+			this.lblClave.Text = "Clave";
 			// 
-			// txtUsuario
+			// lblNombre
 			// 
-			this.txtUsuario.Location = new System.Drawing.Point(81, 18);
-			this.txtUsuario.Name = "txtUsuario";
-			this.txtUsuario.Size = new System.Drawing.Size(100, 20);
-			this.txtUsuario.TabIndex = 2;
+			this.lblNombre.Location = new System.Drawing.Point(13, 87);
+			this.lblNombre.Name = "lblNombre";
+			this.lblNombre.Size = new System.Drawing.Size(51, 23);
+			this.lblNombre.TabIndex = 2;
+			this.lblNombre.Text = "Nombre";
 			// 
-			// txtContraseña
+			// lblPrecio
 			// 
-			this.txtContraseña.Location = new System.Drawing.Point(81, 53);
-			this.txtContraseña.Name = "txtContraseña";
-			this.txtContraseña.Size = new System.Drawing.Size(177, 20);
-			this.txtContraseña.TabIndex = 3;
+			this.lblPrecio.Location = new System.Drawing.Point(13, 114);
+			this.lblPrecio.Name = "lblPrecio";
+			this.lblPrecio.Size = new System.Drawing.Size(51, 23);
+			this.lblPrecio.TabIndex = 3;
+			this.lblPrecio.Text = "Precio";
 			// 
-			// btnEntar
+			// txtClave
 			// 
-			this.btnEntar.Location = new System.Drawing.Point(116, 97);
-			this.btnEntar.Name = "btnEntar";
-			this.btnEntar.Size = new System.Drawing.Size(75, 23);
-			this.btnEntar.TabIndex = 4;
-			this.btnEntar.Text = "ENTRAR";
-			this.btnEntar.UseVisualStyleBackColor = true;
-			this.btnEntar.Click += new System.EventHandler(this.BtnEntarClick);
+			this.txtClave.Location = new System.Drawing.Point(67, 60);
+			this.txtClave.Name = "txtClave";
+			this.txtClave.Size = new System.Drawing.Size(100, 20);
+			this.txtClave.TabIndex = 4;
 			// 
-			// FrmLogin
+			// txtNombre
+			// 
+			this.txtNombre.Location = new System.Drawing.Point(67, 87);
+			this.txtNombre.Name = "txtNombre";
+			this.txtNombre.Size = new System.Drawing.Size(100, 20);
+			this.txtNombre.TabIndex = 5;
+			// 
+			// txtPrecio
+			// 
+			this.txtPrecio.Location = new System.Drawing.Point(67, 114);
+			this.txtPrecio.Name = "txtPrecio";
+			this.txtPrecio.Size = new System.Drawing.Size(100, 20);
+			this.txtPrecio.TabIndex = 6;
+			// 
+			// btnGuardar
+			// 
+			this.btnGuardar.Location = new System.Drawing.Point(12, 152);
+			this.btnGuardar.Name = "btnGuardar";
+			this.btnGuardar.Size = new System.Drawing.Size(75, 23);
+			this.btnGuardar.TabIndex = 7;
+			this.btnGuardar.Text = "Guardar";
+			this.btnGuardar.UseVisualStyleBackColor = true;
+			// 
+			// btnCancelar
+			// 
+			this.btnCancelar.Location = new System.Drawing.Point(92, 152);
+			this.btnCancelar.Name = "btnCancelar";
+			this.btnCancelar.Size = new System.Drawing.Size(75, 23);
+			this.btnCancelar.TabIndex = 8;
+			this.btnCancelar.Text = "Cancelar";
+			this.btnCancelar.UseVisualStyleBackColor = true;
+			// 
+			// MainForm
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(320, 186);
-			this.Controls.Add(this.btnEntar);
-			this.Controls.Add(this.txtContraseña);
-			this.Controls.Add(this.txtUsuario);
-			this.Controls.Add(this.label2);
+			this.ClientSize = new System.Drawing.Size(190, 203);
+			this.Controls.Add(this.btnCancelar);
+			this.Controls.Add(this.btnGuardar);
+			this.Controls.Add(this.txtPrecio);
+			this.Controls.Add(this.txtNombre);
+			this.Controls.Add(this.txtClave);
+			this.Controls.Add(this.lblPrecio);
+			this.Controls.Add(this.lblNombre);
+			this.Controls.Add(this.lblClave);
 			this.Controls.Add(this.label1);
-			this.Name = "FrmLogin";
-			this.Text = "Login";
+			this.Name = "MainForm";
+			this.Text = "Producto";
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
-		private System.Windows.Forms.Button btnEntar;
-		private System.Windows.Forms.TextBox txtContraseña;
-		private System.Windows.Forms.TextBox txtUsuario;
-		private System.Windows.Forms.Label label2;
+		private System.Windows.Forms.Button btnCancelar;
+		private System.Windows.Forms.Button btnGuardar;
+		private System.Windows.Forms.TextBox txtPrecio;
+		private System.Windows.Forms.TextBox txtNombre;
+		private System.Windows.Forms.TextBox txtClave;
+		private System.Windows.Forms.Label lblPrecio;
+		private System.Windows.Forms.Label lblNombre;
+		private System.Windows.Forms.Label lblClave;
 		private System.Windows.Forms.Label label1;
 	}
 }
